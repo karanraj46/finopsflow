@@ -1,0 +1,1 @@
+select usage_date, tier from {{ ref('fct_unit_economics_daily') }} group by 1, 2 having count(*) > 1

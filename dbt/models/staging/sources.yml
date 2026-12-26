@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: focus_costs
+        columns:
+          - name: BilledCost
+            data_tests: [not_null]
+      - name: telemetry
+      - name: deployments

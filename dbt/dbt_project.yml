@@ -1,0 +1,12 @@
+name: finopsflow
+version: "1.0.0"
+profile: finopsflow
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  finopsflow:
+    staging: {+materialized: view}
+    marts: {+materialized: table}
+vars:
+  impact_window_days: 14     # days compared before and after each release (use whole weeks)
+  anomaly_threshold: 0.25    # flag a day when it is 25% above normal
